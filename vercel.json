@@ -1,4 +1,12 @@
 {
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "blog-rho-beryl-97.vercel.app" }],
+      "destination": "https://www.luuthimo.com/$1",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/",
